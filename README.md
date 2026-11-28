@@ -9,6 +9,7 @@ Hands-on identity labs built around a hybrid environment: on-premises Active Dir
 1. [Hybrid sync with Entra Connect and filtering](scenarios/01-entra-connect-install-and-basic-sync/)
 2. [SSPR with password writeback and password protection](scenarios/02-password-writeback-sspr-and-protection/)
 3. [Conditional Access: MFA and geo-blocking](scenarios/03-mfa-and-conditional-access-basics/)
+4. [Privileged Accounts and Break-Glass Setup with Microsoft Graph](scenarios/04-privileged-accounts-and-break-glass/)
 
 Each scenario folder contains its own README with the goal, prerequisites, steps, and the final result.
 
